@@ -9,6 +9,7 @@ https://aur.archlinux.org/rofi-keepassxc.git
 cd rofi-keepassxc
 makepkg -si
 ```
+Also avaible rofi-keepassxc-git.
 
 ## From source
 ### Dependencies
